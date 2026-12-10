@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Start Simple</title>
+<meta name="claude:search" content="Contact page with phone, email and an enquiry form for a free website or other services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="Start Simple home">
+<span class="tile">S.</span>
+<span class="wm"><b>START SIMPLE</b><span>Websites and marketing for trades</span></span></a>
+<nav id="nav"><a href="free-website.html">Free Website</a><a href="seo-ai-search.html">SEO &amp; AI Search</a><a href="ai-for-business.html">AI for Business</a><a href="the-guide.html">The Guide</a><a href="start-a-business.html">Start a Business</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<a class="btn call" href="tel:2504691957" aria-label="Call 250 469 1957">Call<span class="num"> 250 469 1957</span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<main id="top">
+<section id="contact" class="cta"><div class="wrap two">
+<div>
+<div class="kicker" style="color:var(--gold)">Contact</div>
+<h2>Let's get your free website started.</h2>
+<p>Tell me a little about your business and I'll get back to you within one business day.</p>
+<div class="info">
+<div><b>Web</b>start-simple.ca</div>
+<div><b>Email</b><a href="mailto:startsimple.john@gmail.com">startsimple.john@gmail.com</a></div>
+<div><b>Phone</b><a href="tel:2504691957">250 469 1957</a></div>
+<div><b>Area</b>Kelowna and the Central Okanagan</div>
+</div>
+</div>
+<form id="f">
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Business name<input name="biz" autocomplete="organization"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label class="full">I'm interested in
+<select name="svc"><option>Free website + Google setup</option><option>SEO &amp; AI search</option><option>AI for my business</option><option>The Start Simple Guide</option><option>Help starting a building or reno company</option></select></label>
+<label class="full">Tell me about your business<textarea name="msg" rows="4"></textarea></label>
+<div class="full" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit">Send</button><p id="sent" aria-live="polite"></p></div>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><b>START SIMPLE</b><div>start-simple.ca · Kelowna, BC · Websites and marketing for trades</div></div>
+<nav aria-label="Footer"><a href="free-website.html">Free Website</a><a href="seo-ai-search.html">SEO</a><a href="ai-for-business.html">AI</a><a href="the-guide.html">Guide</a><a href="contact.html">Contact</a></nav>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
